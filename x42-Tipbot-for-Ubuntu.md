@@ -49,7 +49,7 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
 
 9. Configure the tipbot.
    * Open the config: `nano tipbot/appsettings.json`
-   * Replace with this:
+   * Replace with the following, and change the parameters to fit your configuration:
 ```
 {
   "Logging": {
