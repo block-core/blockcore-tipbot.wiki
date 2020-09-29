@@ -17,8 +17,8 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
    * ![image](https://user-images.githubusercontent.com/44410798/94377360-1a5d6480-00de-11eb-949b-53180f895359.png)
    
 3. Install the x42 wallet/node on your Ubuntu installation
-   * Get latest xCore for your ubuntu by running the following command: `wget https://github.com/x42protocol/xCore/releases/download/v5.0.0-b21/xCore-v5.0.0-b21-linux-amd64.deb`
-   * Then this command: sudo dpkg -i xCore-v5.0.0-b21-linux-amd64.deb
+   * Get latest xCore for your ubuntu by running the following command: `wget https://github.com/x42protocol/xCore/releases/download/v5.0.0-b22/xCore-v5.0.0-b22-linux-amd64.deb`
+   * Then this command: sudo dpkg -i xCore-v5.0.0-b22-linux-amd64.deb
      * If error **dpkg: dependency problems prevent configuration of xcore** the run: `sudo apt-get install -f`
    * Run the node in either a [screen session](https://www.interserver.net/tips/kb/using-screen-to-attach-and-detach-console-sessions/) or write a script to run the service.
      * To run the node, use: `/opt/xCore/resources/daemon/x42.Node`
