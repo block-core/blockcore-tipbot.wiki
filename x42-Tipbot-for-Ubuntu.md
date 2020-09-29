@@ -84,7 +84,7 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
     },
     "TipsEnabled": false, // If you want to disable tips, set this to false. It is true by default.
     "Ticker": "x42", // The coin/token ticker for the current chain of the TipBot.
-    "NetworkFee": "0.00000000", // The network fee for withdraws
+    "NetworkFee": 0.00000000, // The network fee for withdraws
     "ApiUrl": "http://localhost:42220/", // URL of API server. Usually http://127.0.0.1:<API port>/
     "UseSegwit": false, // Enable use of Segwit addresses or legacy.
     "BotOptionalPrefix": "", // The prefix that the bot triggers to and will use as username.
@@ -94,10 +94,10 @@ _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on
     "WalletRecoveryPhrase": "", // OPTIONAL: Wallet recovery phrase (mnemonic).
     "MinConfirmationsForDeposit": 6, // Number of confirmations before balance is available for tipping.
     "PregeneratedAddressesCount": 8000,
-    "MinWithdrawAmount": "0.1m",
-    "MinQuizAmount": "0.1m",
-    "MinMakeItRainTipAmount": "0.1m",
-    "MinTipAmount": "0.001m",
+    "MinWithdrawAmount": 0.1,
+    "MinQuizAmount": 0.1,
+    "MinMakeItRainTipAmount": 0.1,
+    "MinTipAmount": 0.001,
     "MaxChartUsersCount": 3,
     "MaxDaysChartCount": 30,
     "EnableMigrations": true, // Specifies if bit should attempt to update the database on startup.
