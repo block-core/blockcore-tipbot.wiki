@@ -3,7 +3,7 @@ I explain an easy way and a hard way to add the x42 tipbot to discord, both have
 # Easy Way
 Have an admin of the server add the setup and configured x42 tipbot:
 
-https://discord.com/api/oauth2/authorize?client_id=755172394548854824&permissions=2048&scope=bot
+https://discord.com/api/oauth2/authorize?client_id=755172394548854824&permissions=489536&scope=bot
 
 # Not as easy way:
 _Note: I wrote this guide using **Ubuntu 20.04.1 LTS** It may or may not work on other distros._
